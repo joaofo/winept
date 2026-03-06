@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wine PT</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div id="age-gate" class="age-gate">
+    <div class="gate-card">
+      <h1>Wine PT</h1>
+      <p>To visit this website, you must be of legal drinking and purchasing age in your country/region. If there is no legal age for consuming alcohol, you must be over 21. Are you over 21?</p>
+      <div class="gate-actions">
+        <button id="age-yes" class="btn btn-primary">Yes</button>
+        <button id="age-no" class="btn btn-secondary">No</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="app" class="hidden" data-attribution="João Fonseca">
+    <header class="hero">
+      <h1>Wine PT</h1>
+      <p id="subtitle"></p>
+      <div class="controls">
+        <label for="date-select" id="date-label"></label>
+        <select id="date-select"></select>
+        <div class="report-links">
+          <a id="report-pt" target="_blank" rel="noopener">PT</a>
+          <a id="report-en" target="_blank" rel="noopener">EN</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="summary-cards" class="cards"></section>
+
+    <section>
+      <h2 id="stats-title"></h2>
+      <div class="table-wrap">
+        <table id="category-table"></table>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="wines-title"></h2>
+      <div class="table-wrap">
+        <table id="wines-table"></table>
+      </div>
+    </section>
+
+    <footer>
+      <span id="attribution">Created by João Fonseca</span>
+    </footer>
+  </main>
+
+  <script type="module" src="./assets/app.js"></script>
+  <style>:root{--veuve-yellow:#f7e26b;}</style>
+</body>
+</html>
