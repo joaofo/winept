@@ -84,6 +84,39 @@ def parse_eur_price(value: object) -> float | None:
     return round(number, 2)
 
 
+REGION_PATTERNS: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"\bpen[ií]nsula de set[úu]bal\b", re.IGNORECASE), "Península de Setúbal"),
+    (re.compile(r"\bvinho verde\b", re.IGNORECASE), "Vinho Verde"),
+    (re.compile(r"\bdouro\b", re.IGNORECASE), "Douro"),
+    (re.compile(r"\bd[aã]o\b", re.IGNORECASE), "Dão"),
+    (re.compile(r"\balentejo\b", re.IGNORECASE), "Alentejo"),
+    (re.compile(r"\btejo\b", re.IGNORECASE), "Tejo"),
+    (re.compile(r"\bbairrada\b", re.IGNORECASE), "Bairrada"),
+    (re.compile(r"\blisboa\b", re.IGNORECASE), "Lisboa"),
+    (re.compile(r"\bset[úu]bal\b", re.IGNORECASE), "Setúbal"),
+    (re.compile(r"\btr[aá]s[- ]os[- ]montes\b", re.IGNORECASE), "Trás-os-Montes"),
+    (re.compile(r"\bbeira interior\b", re.IGNORECASE), "Beira Interior"),
+    (re.compile(r"\balgarve\b", re.IGNORECASE), "Algarve"),
+    (re.compile(r"\bmadeira\b", re.IGNORECASE), "Madeira"),
+    (re.compile(r"\bporto\b", re.IGNORECASE), "Porto"),
+    (re.compile(r"\brioja\b", re.IGNORECASE), "Rioja"),
+    (re.compile(r"\bbordeaux\b", re.IGNORECASE), "Bordeaux"),
+    (re.compile(r"\b(?:burgundy|borgonha)\b", re.IGNORECASE), "Burgundy"),
+    (re.compile(r"\bchampagne\b", re.IGNORECASE), "Champagne"),
+]
+
+
+def infer_region_terroir(*texts: object) -> str | None:
+    for value in texts:
+        normalized = normalize_text(value)
+        if not normalized:
+            continue
+        for pattern, label in REGION_PATTERNS:
+            if pattern.search(normalized):
+                return label
+    return None
+
+
 def compute_category_stats(rows: Iterable[dict]) -> list[dict]:
     grouped: dict[str, dict] = defaultdict(lambda: {"count_products": 0, "prices": []})
 
@@ -300,12 +333,16 @@ def build_daily_payload(rows: list[dict], snapshot_date: str | None = None, gene
 
     normalized_rows = []
     for row in rows:
+        explicit_region = normalize_text(row.get("regiao") or row.get("region") or row.get("terroir"))
+        inferred_region = explicit_region or infer_region_terroir(row.get("product_name"), row.get("category"))
+
         normalized_rows.append(
             {
                 **row,
                 "product_name": normalize_text(row.get("product_name")),
                 "brand": normalize_text(row.get("brand")),
                 "category": normalize_text(row.get("category")),
+                "regiao": inferred_region,
                 "price_eur": parse_eur_price(row.get("price_eur")),
             }
         )
@@ -376,6 +413,7 @@ def render_daily_report_html(payload: dict, lang: str, attribution_name: str) ->
             "<tr>"
             f"<td>{html.escape((row.get('product_name') or '—'))}</td>"
             f"<td>{html.escape((row.get('brand') or '—'))}</td>"
+            f"<td>{html.escape((row.get('regiao') or '—'))}</td>"
             f"<td>{html.escape((row.get('category') or '—'))}</td>"
             f"<td>{html.escape((row.get('retailer') or '—'))}</td>"
             f"<td>{_fmt_price(row.get('price_eur'))}</td>"
@@ -441,6 +479,7 @@ def render_daily_report_html(payload: dict, lang: str, attribution_name: str) ->
         <tr>
           <th>{'Produto' if is_pt else 'Product'}</th>
           <th>{'Marca' if is_pt else 'Brand'}</th>
+          <th>{'Região / Terroir' if is_pt else 'Region / Terroir'}</th>
           <th>{'Categoria' if is_pt else 'Category'}</th>
           <th>{'Retalhista' if is_pt else 'Retailer'}</th>
           <th>{'Preço' if is_pt else 'Price'}</th>
@@ -504,6 +543,11 @@ def build_index_html(attribution_name: str = "João Fonseca") -> str:
 
     <section>
       <h2 id=\"wines-title\"></h2>
+      <div class=\"table-tools\">
+        <label for=\"product-search\" id=\"search-label\"></label>
+        <input id=\"product-search\" type=\"search\" autocomplete=\"off\" />
+        <span id=\"results-count\" class=\"results-count\"></span>
+      </div>
       <div class=\"table-wrap\">
         <table id=\"wines-table\"></table>
       </div>
@@ -624,19 +668,28 @@ body {{ margin: 0; font-family: Inter, Segoe UI, Roboto, Helvetica, Arial, sans-
 .btn-secondary {{ background: #fff; color: var(--black); border: 1px solid #ddd; }}
 .hero {{ background: linear-gradient(130deg, var(--yellow), var(--gold)); padding: 1rem 1.1rem; }}
 .controls {{ display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }}
-#date-select {{ min-width: 180px; padding: .45rem; border-radius: 8px; border: 1px solid #9f8a3a; }}
+#date-select, #product-search {{ min-width: 180px; padding: .45rem; border-radius: 8px; border: 1px solid #9f8a3a; }}
+#product-search {{ min-width: 260px; background: #fff; }}
 .report-links a {{ margin-right: .45rem; text-decoration: none; font-weight: 700; color: var(--black); background: rgba(255,255,255,.7); padding: .35rem .55rem; border-radius: 8px; }}
 .cards {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .75rem; padding: .9rem 1.1rem; }}
 .card {{ background: #fff; border: 1px solid #e8e2c5; border-radius: 14px; padding: .8rem; }}
 section {{ padding: .4rem 1.1rem .8rem; }}
+.table-tools {{ display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; margin: .2rem 0 .6rem; }}
+.results-count {{ margin-left: auto; font-size: .88rem; opacity: .78; }}
 .table-wrap {{ overflow: auto; background: #fff; border-radius: 12px; border: 1px solid #ece3bf; }}
-table {{ width: 100%; border-collapse: collapse; min-width: 700px; }}
+table {{ width: 100%; border-collapse: collapse; min-width: 860px; }}
 th, td {{ border-bottom: 1px solid #eee; padding: .55rem .6rem; text-align: left; font-size: .92rem; }}
 th {{ background: #fbf4d9; position: sticky; top: 0; z-index: 1; }}
+th .sort-btn {{ width: 100%; border: 0; background: transparent; font: inherit; text-align: left; color: inherit; cursor: pointer; display: inline-flex; align-items: center; justify-content: space-between; gap: .35rem; padding: 0; }}
+th .sort-btn .sort-indicator {{ opacity: .7; font-size: .82em; }}
+th .sort-btn[aria-sort=\"ascending\"] .sort-indicator,
+th .sort-btn[aria-sort=\"descending\"] .sort-indicator {{ opacity: 1; }}
 footer {{ padding: 1rem 1.1rem 1.8rem; font-size: .95rem; opacity: .85; }}
 @media (max-width: 700px) {{
   .hero h1 {{ margin-bottom: .3rem; }}
-  table {{ min-width: 560px; }}
+  #product-search {{ min-width: 100%; }}
+  .results-count {{ width: 100%; margin-left: 0; }}
+  table {{ min-width: 640px; }}
 }}
 """.strip()
     (assets_dir / "style.css").write_text(style_css + "\n", encoding="utf-8")
@@ -665,6 +718,9 @@ const I18N = {
     dateLabel: 'Data',
     statsTitle: 'Estatísticas por categoria',
     winesTitle: 'Vinhos monitorizados',
+    searchLabel: 'Pesquisar produto',
+    searchPlaceholder: 'Escreva para procurar por nome, marca, região ou retalhista',
+    showing: 'A mostrar {shown} de {total} produtos',
     products: 'Produtos',
     priced: 'Com preço',
     min: 'Mínimo',
@@ -674,6 +730,7 @@ const I18N = {
     retailer: 'Retalhista',
     brand: 'Marca',
     product: 'Produto',
+    region: 'Região / Terroir',
     price: 'Preço',
     noPrice: 'Sem preço',
     denied: 'Acesso recusado. Este conteúdo é apenas para maiores de idade legal.',
@@ -684,6 +741,9 @@ const I18N = {
     dateLabel: 'Date',
     statsTitle: 'Category statistics',
     winesTitle: 'Tracked wines',
+    searchLabel: 'Search product',
+    searchPlaceholder: 'Type to search by name, brand, region, or retailer',
+    showing: 'Showing {shown} of {total} products',
     products: 'Products',
     priced: 'Priced',
     min: 'Min',
@@ -693,6 +753,7 @@ const I18N = {
     retailer: 'Retailer',
     brand: 'Brand',
     product: 'Product',
+    region: 'Region / Terroir',
     price: 'Price',
     noPrice: 'No price',
     denied: 'Access denied. This content is for legal-age visitors only.',
@@ -700,15 +761,170 @@ const I18N = {
   }
 };
 
+const REGION_PATTERNS = [
+  [/\bpen[ií]nsula de set[úu]bal\b/i, 'Península de Setúbal'],
+  [/\bvinho verde\b/i, 'Vinho Verde'],
+  [/\bdouro\b/i, 'Douro'],
+  [/\bd[aã]o\b/i, 'Dão'],
+  [/\balentejo\b/i, 'Alentejo'],
+  [/\btejo\b/i, 'Tejo'],
+  [/\bbairrada\b/i, 'Bairrada'],
+  [/\blisboa\b/i, 'Lisboa'],
+  [/\bset[úu]bal\b/i, 'Setúbal'],
+  [/\btr[aá]s[- ]os[- ]montes\b/i, 'Trás-os-Montes'],
+  [/\bbeira interior\b/i, 'Beira Interior'],
+  [/\balgarve\b/i, 'Algarve'],
+  [/\bmadeira\b/i, 'Madeira'],
+  [/\bporto\b/i, 'Porto'],
+  [/\brioja\b/i, 'Rioja'],
+  [/\bbordeaux\b/i, 'Bordeaux'],
+  [/\b(?:burgundy|borgonha)\b/i, 'Burgundy'],
+  [/\bchampagne\b/i, 'Champagne'],
+];
+
+const CATEGORY_COLUMNS = [
+  { key: 'category', i18nKey: 'category', type: 'text', defaultDir: 'asc' },
+  { key: 'count_products', i18nKey: 'products', type: 'number', defaultDir: 'desc' },
+  { key: 'min_price_eur', i18nKey: 'min', type: 'number', defaultDir: 'desc' },
+  { key: 'avg_price_eur', i18nKey: 'avg', type: 'number', defaultDir: 'desc' },
+  { key: 'max_price_eur', i18nKey: 'max', type: 'number', defaultDir: 'desc' },
+];
+
+const WINE_COLUMNS = [
+  { key: 'product_name', i18nKey: 'product', type: 'text', defaultDir: 'asc' },
+  { key: 'brand', i18nKey: 'brand', type: 'text', defaultDir: 'asc' },
+  { key: 'regiao', i18nKey: 'region', type: 'text', defaultDir: 'asc' },
+  { key: 'category', i18nKey: 'category', type: 'text', defaultDir: 'asc' },
+  { key: 'retailer', i18nKey: 'retailer', type: 'text', defaultDir: 'asc' },
+  { key: 'price_eur', i18nKey: 'price', type: 'number', defaultDir: 'desc' },
+];
+
+const STATE = {
+  rows: [],
+  categoryStats: [],
+  searchTerm: '',
+  wineSort: { key: 'price_eur', dir: 'desc' },
+  categorySort: { key: 'count_products', dir: 'desc' },
+};
+
+let interactionsBound = false;
+
 function fmtPrice(value) {
   if (value === null || value === undefined) return '—';
   return new Intl.NumberFormat(undefined, { style: 'currency', currency: 'EUR' }).format(value);
 }
 
-async function fetchJSON(path) {
-  const response = await fetch(path, { cache: 'no-store' });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  return response.json();
+function escapeHTML(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/\"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function normalizeText(value) {
+  if (value === null || value === undefined) return null;
+  const cleaned = String(value).replace(/\\s+/g, ' ').trim();
+  return cleaned || null;
+}
+
+function inferRegion(row) {
+  const explicit = normalizeText(row.regiao || row.region || row.terroir);
+  if (explicit) return explicit;
+
+  const source = [row.product_name, row.category].map((part) => normalizeText(part) || '').join(' ');
+  for (const [pattern, label] of REGION_PATTERNS) {
+    if (pattern.test(source)) return label;
+  }
+  return null;
+}
+
+function enrichRows(rows = []) {
+  return rows.map((row) => ({
+    ...row,
+    regiao: inferRegion(row),
+  }));
+}
+
+function getColumn(columns, key) {
+  return columns.find((column) => column.key === key);
+}
+
+function toggleSort(currentSort, key, columns) {
+  if (currentSort.key === key) {
+    return { key, dir: currentSort.dir === 'asc' ? 'desc' : 'asc' };
+  }
+
+  const column = getColumn(columns, key);
+  return { key, dir: column?.defaultDir || (column?.type === 'number' ? 'desc' : 'asc') };
+}
+
+function compareValues(a, b, type, dir) {
+  let comparison = 0;
+
+  if (type === 'number') {
+    const aNum = Number.isFinite(Number(a)) ? Number(a) : null;
+    const bNum = Number.isFinite(Number(b)) ? Number(b) : null;
+
+    if (aNum === null && bNum === null) comparison = 0;
+    else if (aNum === null) comparison = 1;
+    else if (bNum === null) comparison = -1;
+    else comparison = aNum - bNum;
+  } else {
+    const aText = String(a ?? '').toLocaleLowerCase();
+    const bText = String(b ?? '').toLocaleLowerCase();
+    comparison = aText.localeCompare(bText, undefined, { sensitivity: 'base' });
+  }
+
+  return dir === 'desc' ? -comparison : comparison;
+}
+
+function sortRows(rows, sort, columns) {
+  const column = getColumn(columns, sort.key) || { type: 'text' };
+
+  return [...rows].sort((left, right) => {
+    const primary = compareValues(left?.[sort.key], right?.[sort.key], column.type, sort.dir);
+    if (primary !== 0) return primary;
+
+    const leftName = String(left?.product_name ?? '');
+    const rightName = String(right?.product_name ?? '');
+    return leftName.localeCompare(rightName, undefined, { sensitivity: 'base' });
+  });
+}
+
+function buildSortableHead(columns, i18n, sort, tableName) {
+  const cells = columns
+    .map((column) => {
+      const isActive = sort.key === column.key;
+      const ariaSort = isActive ? (sort.dir === 'asc' ? 'ascending' : 'descending') : 'none';
+      const indicator = isActive ? (sort.dir === 'asc' ? '▲' : '▼') : '↕';
+      const label = i18n[column.i18nKey] || column.key;
+
+      return `<th><button type=\"button\" class=\"sort-btn\" data-sort-table=\"${tableName}\" data-sort-key=\"${column.key}\" aria-sort=\"${ariaSort}\"><span>${escapeHTML(label)}</span><span class=\"sort-indicator\">${indicator}</span></button></th>`;
+    })
+    .join('');
+
+  return `<thead><tr>${cells}</tr></thead>`;
+}
+
+function filterWineRows(rows, term) {
+  const needle = normalizeText(term)?.toLocaleLowerCase();
+  if (!needle) return rows;
+
+  return rows.filter((row) => {
+    const haystack = [row.product_name, row.brand, row.regiao, row.category, row.retailer]
+      .map((item) => normalizeText(item) || '')
+      .join(' ')
+      .toLocaleLowerCase();
+
+    return haystack.includes(needle);
+  });
+}
+
+function updateResultsCount(i18n, shown, total) {
+  const target = document.getElementById('results-count');
+  target.textContent = i18n.showing.replace('{shown}', String(shown)).replace('{total}', String(total));
 }
 
 function renderCards(summary, i18n) {
@@ -718,35 +934,88 @@ function renderCards(summary, i18n) {
     [i18n.min, fmtPrice(summary.min_price_eur)],
     [i18n.max, fmtPrice(summary.max_price_eur)],
   ];
+
   const cards = document.getElementById('summary-cards');
   cards.innerHTML = items
-    .map(([label, value]) => `<article class=\"card\"><strong>${label}:</strong> ${value}</article>`)
+    .map(([label, value]) => `<article class=\"card\"><strong>${escapeHTML(label)}:</strong> ${escapeHTML(value)}</article>`)
     .join('');
 }
 
-function renderCategoryTable(stats, i18n) {
+function renderCategoryTable(i18n) {
   const table = document.getElementById('category-table');
-  const head = `<thead><tr><th>${i18n.category}</th><th>${i18n.products}</th><th>${i18n.min}</th><th>${i18n.avg}</th><th>${i18n.max}</th></tr></thead>`;
-  const body = `<tbody>${stats
-    .map((row) => `<tr><td>${row.category ?? '—'}</td><td>${row.count_products}</td><td>${fmtPrice(row.min_price_eur)}</td><td>${fmtPrice(row.avg_price_eur)}</td><td>${fmtPrice(row.max_price_eur)}</td></tr>`)
+  const sorted = sortRows(STATE.categoryStats, STATE.categorySort, CATEGORY_COLUMNS);
+
+  const head = buildSortableHead(CATEGORY_COLUMNS, i18n, STATE.categorySort, 'category');
+  const body = `<tbody>${sorted
+    .map(
+      (row) => `<tr><td>${escapeHTML(row.category ?? '—')}</td><td>${row.count_products ?? 0}</td><td>${fmtPrice(row.min_price_eur)}</td><td>${fmtPrice(row.avg_price_eur)}</td><td>${fmtPrice(row.max_price_eur)}</td></tr>`,
+    )
     .join('')}</tbody>`;
+
   table.innerHTML = head + body;
 }
 
-function renderWineTable(rows, i18n) {
+function renderWineTable(i18n) {
   const table = document.getElementById('wines-table');
-  const head = `<thead><tr><th>${i18n.product}</th><th>${i18n.brand}</th><th>${i18n.category}</th><th>${i18n.retailer}</th><th>${i18n.price}</th></tr></thead>`;
-  const body = `<tbody>${rows
-    .map((row) => `<tr><td>${row.product_name ?? '—'}</td><td>${row.brand ?? '—'}</td><td>${row.category ?? '—'}</td><td>${row.retailer ?? '—'}</td><td>${row.price_eur == null ? i18n.noPrice : fmtPrice(row.price_eur)}</td></tr>`)
+  const filtered = filterWineRows(STATE.rows, STATE.searchTerm);
+  const sorted = sortRows(filtered, STATE.wineSort, WINE_COLUMNS);
+
+  updateResultsCount(i18n, sorted.length, STATE.rows.length);
+
+  const head = buildSortableHead(WINE_COLUMNS, i18n, STATE.wineSort, 'wines');
+  const body = `<tbody>${sorted
+    .map(
+      (row) => `<tr><td>${escapeHTML(row.product_name ?? '—')}</td><td>${escapeHTML(row.brand ?? '—')}</td><td>${escapeHTML(row.regiao ?? '—')}</td><td>${escapeHTML(row.category ?? '—')}</td><td>${escapeHTML(row.retailer ?? '—')}</td><td>${row.price_eur == null ? escapeHTML(i18n.noPrice) : fmtPrice(row.price_eur)}</td></tr>`,
+    )
     .join('')}</tbody>`;
+
   table.innerHTML = head + body;
+}
+
+function bindInteractions(i18n) {
+  if (interactionsBound) return;
+  interactionsBound = true;
+
+  const searchInput = document.getElementById('product-search');
+  searchInput.addEventListener('input', () => {
+    STATE.searchTerm = searchInput.value || '';
+    renderWineTable(i18n);
+  });
+
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-sort-table][data-sort-key]');
+    if (!button) return;
+
+    const tableName = button.dataset.sortTable;
+    const key = button.dataset.sortKey;
+
+    if (tableName === 'wines') {
+      STATE.wineSort = toggleSort(STATE.wineSort, key, WINE_COLUMNS);
+      renderWineTable(i18n);
+      return;
+    }
+
+    if (tableName === 'category') {
+      STATE.categorySort = toggleSort(STATE.categorySort, key, CATEGORY_COLUMNS);
+      renderCategoryTable(i18n);
+    }
+  });
+}
+
+async function fetchJSON(path) {
+  const response = await fetch(path, { cache: 'no-store' });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response.json();
 }
 
 async function loadAndRender(entry, i18n) {
   const payload = await fetchJSON(`./data/${entry.data_file.replace('./', '')}`);
+  STATE.categoryStats = payload.category_stats || [];
+  STATE.rows = enrichRows(payload.rows || []);
+
   renderCards(payload.summary, i18n);
-  renderCategoryTable(payload.category_stats || [], i18n);
-  renderWineTable(payload.rows || [], i18n);
+  renderCategoryTable(i18n);
+  renderWineTable(i18n);
 
   document.getElementById('report-pt').href = `./data/${entry.report_pt.replace('./', '')}`;
   document.getElementById('report-en').href = `./data/${entry.report_en.replace('./', '')}`;
@@ -760,6 +1029,10 @@ async function init() {
   document.getElementById('date-label').textContent = i18n.dateLabel;
   document.getElementById('stats-title').textContent = i18n.statsTitle;
   document.getElementById('wines-title').textContent = i18n.winesTitle;
+  document.getElementById('search-label').textContent = i18n.searchLabel;
+  document.getElementById('product-search').placeholder = i18n.searchPlaceholder;
+
+  bindInteractions(i18n);
 
   const index = await fetchJSON('./data/index.json');
   const dates = sortDatesDesc(index.dates.map((x) => x.date));

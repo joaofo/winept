@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-03-06T22:24:58.309657+00:00",
+  "generated_at": "2026-03-07T18:56:43.206197+00:00",
   "snapshot_date": "2026-03-06",
   "summary": {
     "total_products": 140,
@@ -68,7 +68,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5787176",
       "barcode": "5601954001225",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -83,7 +84,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4879565",
       "barcode": "5601531109122",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -98,7 +100,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2851994",
       "barcode": "5010867204928",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -113,7 +116,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7167823",
       "barcode": "5604882919105",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -128,7 +132,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5005320",
       "barcode": "5608286043022",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -143,7 +148,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2050016",
       "barcode": "5601174101002",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -158,7 +164,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7400556",
       "barcode": "5604882810105",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -173,7 +180,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5604101",
       "barcode": "5601312095620",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -188,7 +196,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8060390",
       "barcode": "5604563001051",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -203,7 +212,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7349696",
       "barcode": "5601109289461",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -218,7 +228,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7769499",
       "barcode": "5604030001584",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Tejo"
     },
     {
       "retailer": "continente",
@@ -233,7 +244,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6552881",
       "barcode": "5601096200319",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -248,7 +260,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5288402",
       "barcode": "5601213188216",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -263,7 +276,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7078108",
       "barcode": "5602154681477",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -278,7 +292,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6878014",
       "barcode": "5601312091905",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -293,7 +308,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5307508",
       "barcode": "5600759207238",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -308,7 +324,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4495343",
       "barcode": "5602926917117",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -323,7 +340,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2994156",
       "barcode": "5602598122321",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -338,7 +356,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4375786",
       "barcode": "5608527000418",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -353,7 +372,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5880693",
       "barcode": "5600301740190",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -368,7 +388,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695955",
       "barcode": "5600676045722",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -383,7 +404,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4732922",
       "barcode": "5602154151444",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -398,7 +420,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4733135",
       "barcode": "5602154001367",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -413,7 +436,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7430420",
       "barcode": "5601129452425",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -428,7 +452,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4723129",
       "barcode": "5602417101209",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -443,7 +468,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695529",
       "barcode": "5600361363612",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -458,7 +484,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2051006",
       "barcode": "5601989001566",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -473,7 +500,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2231314",
       "barcode": "5601989001719",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -488,7 +516,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4681705",
       "barcode": "5601531101126",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -503,7 +532,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7400545",
       "barcode": "5605699001694",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -518,7 +548,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2050687",
       "barcode": "5601731203019",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -533,7 +564,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5311713",
       "barcode": "5601356013161",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -548,7 +580,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5592979",
       "barcode": "5604135012003",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -563,7 +596,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5474344",
       "barcode": "5601333057348",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -578,7 +612,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5369127",
       "barcode": "5600897380015",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Lisboa"
     },
     {
       "retailer": "continente",
@@ -593,7 +628,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695796",
       "barcode": "5600831680423",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -608,7 +644,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6190469",
       "barcode": "5602182360337",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -623,7 +660,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4943047",
       "barcode": "5600314040089",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -638,7 +676,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5883227",
       "barcode": "5601012004748",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -653,7 +692,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2346717",
       "barcode": "5601448106207",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -668,7 +708,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6917624",
       "barcode": "5601012005998",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -683,7 +724,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6804236",
       "barcode": "5602182490331",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Lisboa"
     },
     {
       "retailer": "continente",
@@ -698,7 +740,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5473949",
       "barcode": "5604823008356",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -713,7 +756,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7827376",
       "barcode": "5607411400020",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -728,7 +772,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4879654",
       "barcode": "5601970111120",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -743,7 +788,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7929628",
       "barcode": "5604026999949",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -758,7 +804,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4022038",
       "barcode": "5601012000467",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -773,7 +820,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7151302",
       "barcode": "5604575006266",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Dão"
     },
     {
       "retailer": "continente",
@@ -788,7 +836,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8034824",
       "barcode": "5601381002024",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -803,7 +852,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7316621",
       "barcode": "5602182820336",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Bairrada"
     },
     {
       "retailer": "continente",
@@ -818,7 +868,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7211314",
       "barcode": "5608527003426",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -833,7 +884,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6953450",
       "barcode": "5608527002641",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -848,7 +900,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6177018",
       "barcode": "5608527002603",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -863,7 +916,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7175564",
       "barcode": "5608527002566",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -878,7 +932,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7624127",
       "barcode": "5600965802388",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Lisboa"
     },
     {
       "retailer": "continente",
@@ -893,7 +948,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695617",
       "barcode": "5606005115050",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -908,7 +964,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7607836",
       "barcode": "5607528042212",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -923,7 +980,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7974205",
       "barcode": "5601448105514",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -938,7 +996,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5328738",
       "barcode": "5600391233428",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -953,7 +1012,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7458028",
       "barcode": "5603592040413",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -968,7 +1028,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8112514",
       "barcode": "5602720240237",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -983,7 +1044,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2051076",
       "barcode": "5601448400015",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -998,7 +1060,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7740106",
       "barcode": "5601012001525",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1013,7 +1076,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6926252",
       "barcode": "5601110008044",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -1028,7 +1092,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7174939",
       "barcode": "5604067109505",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Vinho Verde"
     },
     {
       "retailer": "continente",
@@ -1043,7 +1108,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2103486",
       "barcode": "5601012011302",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1058,7 +1124,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2050174",
       "barcode": "5601012011500",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1073,7 +1140,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=3836683",
       "barcode": "5601377000355",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -1088,7 +1156,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5568033",
       "barcode": "5602947000713",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1103,7 +1172,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5339624",
       "barcode": "5601356013086",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -1118,7 +1188,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6588944",
       "barcode": "5604135012201",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1133,7 +1204,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6589681",
       "barcode": "5600314041406",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1148,7 +1220,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7770461",
       "barcode": "5606710546132",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1163,7 +1236,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8475015",
       "barcode": "5601448254137",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1178,7 +1252,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2088651",
       "barcode": "5601213002543",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1193,7 +1268,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2050531",
       "barcode": "5601989001818",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1208,7 +1284,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5397370",
       "barcode": "5608286026018",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1223,7 +1300,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695855",
       "barcode": "5601247311420",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1238,7 +1316,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7435440",
       "barcode": "5600392562060",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Bairrada"
     },
     {
       "retailer": "continente",
@@ -1253,7 +1332,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5422927",
       "barcode": "5607951170193",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Lisboa"
     },
     {
       "retailer": "continente",
@@ -1268,7 +1348,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7021337",
       "barcode": "5601312092933",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1283,7 +1364,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5400644",
       "barcode": "5600759207153",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1298,7 +1380,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4320182",
       "barcode": "5601237000952",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1313,7 +1396,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695937",
       "barcode": "5600265485212",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1328,7 +1412,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5334268",
       "barcode": "5601332008853",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1343,7 +1428,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7435894",
       "barcode": "5607582010516",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Tejo"
     },
     {
       "retailer": "continente",
@@ -1358,7 +1444,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6588793",
       "barcode": "5600378250110",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1373,7 +1460,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7944696",
       "barcode": "5608309014121",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -1388,7 +1476,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695957",
       "barcode": "5600676045746",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1403,7 +1492,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4460830",
       "barcode": "5602154152786",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1418,7 +1508,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4088290",
       "barcode": "5604135001144",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1433,7 +1524,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8034959",
       "barcode": "5601743990006",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Bairrada"
     },
     {
       "retailer": "continente",
@@ -1448,7 +1540,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6019349",
       "barcode": "5600385632015",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Dão"
     },
     {
       "retailer": "continente",
@@ -1463,7 +1556,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=4290913",
       "barcode": "5604135003032",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -1478,7 +1572,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5402336",
       "barcode": "5601356013727",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1493,7 +1588,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7390439",
       "barcode": "5600391235644",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1508,7 +1604,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7817617",
       "barcode": "5602154182417",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1523,7 +1620,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=3957508",
       "barcode": "5605360200074",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1538,7 +1636,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=3637639",
       "barcode": "5605360200050",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1553,7 +1652,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7953230",
       "barcode": "5600822961142",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1568,7 +1668,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8009677",
       "barcode": "5600307540909",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1583,7 +1684,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7104220",
       "barcode": "5600216571223",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1598,7 +1700,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695689",
       "barcode": "5608309005556",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1613,7 +1716,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5465360",
       "barcode": "5604123008896",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1628,7 +1732,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8091448",
       "barcode": "5602235110131",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1643,7 +1748,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6923146",
       "barcode": "5606005020057",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -1658,7 +1764,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7696046",
       "barcode": "5600457601666",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Bairrada"
     },
     {
       "retailer": "continente",
@@ -1673,7 +1780,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5883222",
       "barcode": "5601012004786",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1688,7 +1796,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5795289",
       "barcode": "5600281089791",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1703,7 +1812,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7696083",
       "barcode": "5601144600221",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1718,7 +1828,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5902906",
       "barcode": "5600384830634",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1733,7 +1844,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7410408",
       "barcode": "5602282161100",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1748,7 +1860,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7923444",
       "barcode": "5604823009292",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1763,7 +1876,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7923443",
       "barcode": "5604823007656",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1778,7 +1892,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2088709",
       "barcode": "5601007475454",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1793,7 +1908,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7853593",
       "barcode": "5601381001027",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Alentejo"
     },
     {
       "retailer": "continente",
@@ -1808,7 +1924,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6414326",
       "barcode": "5602182460136",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1823,7 +1940,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7168783",
       "barcode": "5602182730130",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Bairrada"
     },
     {
       "retailer": "continente",
@@ -1838,7 +1956,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7316852",
       "barcode": "5602182731137",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Bairrada"
     },
     {
       "retailer": "continente",
@@ -1853,7 +1972,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695734",
       "barcode": "5600200150120",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1868,7 +1988,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6953447",
       "barcode": "5608527002634",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -1883,7 +2004,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6176955",
       "barcode": "5608527002610",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -1898,7 +2020,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7683641",
       "barcode": "5604575002169",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1913,7 +2036,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6444583",
       "barcode": "5600390419359",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Lisboa"
     },
     {
       "retailer": "continente",
@@ -1928,7 +2052,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7349999",
       "barcode": "5604138012062",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Tejo"
     },
     {
       "retailer": "continente",
@@ -1943,7 +2068,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7695950",
       "barcode": "5600701196115",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Douro"
     },
     {
       "retailer": "continente",
@@ -1958,7 +2084,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8091221",
       "barcode": "5600734548202",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Península de Setúbal"
     },
     {
       "retailer": "continente",
@@ -1973,7 +2100,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5423660",
       "barcode": "5600391233763",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -1988,7 +2116,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7458029",
       "barcode": "5603592040420",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": null
     },
     {
       "retailer": "continente",
@@ -2003,7 +2132,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2827682",
       "barcode": "5602418000112",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2018,7 +2148,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2827672",
       "barcode": "5602418000136",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2033,7 +2164,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2050031",
       "barcode": "5601109111366",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2048,7 +2180,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5592879",
       "barcode": "5602840010000",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2063,7 +2196,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=6243071",
       "barcode": "5601064006790",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2078,7 +2212,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=2050308",
       "barcode": "5601034001503",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2093,7 +2228,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7458140",
       "barcode": "5601083641101",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2108,7 +2244,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=5330385",
       "barcode": "5603081100970",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2123,7 +2260,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8035030",
       "barcode": "5601129030203",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2138,7 +2276,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=8035272",
       "barcode": "5601129030968",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     },
     {
       "retailer": "continente",
@@ -2153,7 +2292,8 @@
       "product_url": "https://www.continente.pt/on/demandware.store/Sites-continente-Site/default/Product-Variation?pid=7768881",
       "barcode": "5601129030975",
       "snapshot_ts": "2026-03-06T22:22:35.519242+00:00",
-      "snapshot_date": "2026-03-06"
+      "snapshot_date": "2026-03-06",
+      "regiao": "Porto"
     }
   ]
 }

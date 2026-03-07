@@ -15,17 +15,26 @@ body { margin: 0; font-family: Inter, Segoe UI, Roboto, Helvetica, Arial, sans-s
 .btn-secondary { background: #fff; color: var(--black); border: 1px solid #ddd; }
 .hero { background: linear-gradient(130deg, var(--yellow), var(--gold)); padding: 1rem 1.1rem; }
 .controls { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
-#date-select { min-width: 180px; padding: .45rem; border-radius: 8px; border: 1px solid #9f8a3a; }
+#date-select, #product-search { min-width: 180px; padding: .45rem; border-radius: 8px; border: 1px solid #9f8a3a; }
+#product-search { min-width: 260px; background: #fff; }
 .report-links a { margin-right: .45rem; text-decoration: none; font-weight: 700; color: var(--black); background: rgba(255,255,255,.7); padding: .35rem .55rem; border-radius: 8px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .75rem; padding: .9rem 1.1rem; }
 .card { background: #fff; border: 1px solid #e8e2c5; border-radius: 14px; padding: .8rem; }
 section { padding: .4rem 1.1rem .8rem; }
+.table-tools { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; margin: .2rem 0 .6rem; }
+.results-count { margin-left: auto; font-size: .88rem; opacity: .78; }
 .table-wrap { overflow: auto; background: #fff; border-radius: 12px; border: 1px solid #ece3bf; }
-table { width: 100%; border-collapse: collapse; min-width: 700px; }
+table { width: 100%; border-collapse: collapse; min-width: 860px; }
 th, td { border-bottom: 1px solid #eee; padding: .55rem .6rem; text-align: left; font-size: .92rem; }
 th { background: #fbf4d9; position: sticky; top: 0; z-index: 1; }
+th .sort-btn { width: 100%; border: 0; background: transparent; font: inherit; text-align: left; color: inherit; cursor: pointer; display: inline-flex; align-items: center; justify-content: space-between; gap: .35rem; padding: 0; }
+th .sort-btn .sort-indicator { opacity: .7; font-size: .82em; }
+th .sort-btn[aria-sort="ascending"] .sort-indicator,
+th .sort-btn[aria-sort="descending"] .sort-indicator { opacity: 1; }
 footer { padding: 1rem 1.1rem 1.8rem; font-size: .95rem; opacity: .85; }
 @media (max-width: 700px) {
   .hero h1 { margin-bottom: .3rem; }
-  table { min-width: 560px; }
+  #product-search { min-width: 100%; }
+  .results-count { width: 100%; margin-left: 0; }
+  table { min-width: 640px; }
 }

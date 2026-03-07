@@ -13,6 +13,9 @@ Daily wine price scraping and publishing pipeline for Portugal-focused retailers
   - latest snapshot by default
   - date selector for previous days
   - category-level statistics
+  - type-to-search product lookup (name/brand/region/retailer)
+  - sortable columns (including price high↔low)
+  - region / terroir (`regiao`) column inferred from product metadata
 
 Attribution appears in the reports and the website footer: **João Fonseca**.
 
