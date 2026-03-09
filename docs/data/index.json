@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-03-09",
+      "data_file": "./daily/2026-03-09.json",
+      "report_pt": "./reports/wines_2026-03-09_pt-PT.html",
+      "report_en": "./reports/wines_2026-03-09_en-GB.html"
+    },
+    {
       "date": "2026-03-06",
       "data_file": "./daily/2026-03-06.json",
       "report_pt": "./reports/wines_2026-03-06_pt-PT.html",
